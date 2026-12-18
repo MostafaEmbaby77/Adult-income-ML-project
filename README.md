@@ -43,3 +43,8 @@ Put `adult.csv` next to `app.py` (or upload it from Step 1 inside the app).
 * **Outliers:** an outlier is not always an error. IQR flags every non-zero `capital.gain/loss` (the IQR is 0), so the
   default is a Z-score cap on `age` and `hours.per.week`, and `log(1+x)` for the capital columns.
 * **Imbalance:** judge the models with recall / F1 for `>50K`, not accuracy alone. Try *class weight = balanced*.
+
+## Author
+
+- **Mostafa Embaby** — Computer Science (Machine Learning), Monufia National University  
+  Email: `fawzymostafa646@gmail.com`
